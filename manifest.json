@@ -3,12 +3,12 @@
   "name": "alfred-agent-skills",
   "version": "1.0.0",
   "repository": "https://github.com/Alfredisabug/skills",
-  "updated_at": "2026-11-16",
+  "updated_at": "2026-11-27",
   "skills": {
     "c-clean-architecture-firmware": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "category": "Engineering",
-      "description": "Clean Architecture and Clean Code (Robert C. Martin) guide for C firmware (MCU/RTOS). Decouples HAL/RTOS from domain logic via const VTABLEs while minimizing RAM, heap usage, and call/branch overhead.",
+      "description": "當使用者要求設計、撰寫、重構或審查 C 語言韌體 (MCU 裸機或 RTOS) 的分層架構、將業務邏輯與 HAL/RTOS 解耦、設計 VTABLE / port 介面，或讓韌體邏輯可在 PC 上單元測試時使用。",
       "path": "skills/engineering/c-clean-architecture-firmware"
     },
     "c-unity-fff-tdd": {
