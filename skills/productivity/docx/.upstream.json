@@ -1,8 +1,8 @@
-﻿{
-    "name":  "docx",
-    "upstream_repo":  "https://github.com/anthropics/skills",
-    "upstream_path":  "skills/docx",
-    "commit_sha":  "fa0fa64bdc967915dc8399e803be67759e1e62b8",
-    "commit_date":  "2026-07-17T02:47:37Z",
-    "synced_at":  "2026-10-28 08:25:11"
+{
+    "name": "docx",
+    "upstream_repo": "https://github.com/anthropics/skills",
+    "upstream_path": "skills/docx",
+    "commit_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+    "commit_date": "2026-11-16T09:22:47-05:00",
+    "synced_at": "2026-11-29 22:14:03"
 }

@@ -1,0 +1,10 @@
+{
+    "name": "ui-ux-pro-max",
+    "upstream_repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "upstream_url": "https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
+    "upstream_path": ".claude/skills/ui-ux-pro-max",
+    "version": "2.15.0",
+    "commit_sha": "968fb3156775cd86f2b2be8652fa25971b9ecacd",
+    "commit_date": "2026-11-29T05:04:37+07:00",
+    "synced_at": "2026-11-29 22:14:22"
+}

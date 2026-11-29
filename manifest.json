@@ -3,7 +3,7 @@
   "name": "alfred-agent-skills",
   "version": "1.0.0",
   "repository": "https://github.com/Alfredisabug/skills",
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-29",
   "skills": {
     "c-clean-architecture-firmware": {
       "version": "1.2.0",
@@ -77,8 +77,14 @@
       "description": "打造與潤飾 Web 及 iOS 介面，遵循 Uizze anti-ui-slop 規範，涵蓋佈局、階層、狀態與原生審查。",
       "path": "skills/engineering/ui-taste"
     },
-    "docx": {
+    "ui-ux-pro-max": {
       "version": "1.0.0",
+      "category": "Engineering",
+      "description": "UI/UX 設計智慧庫，提供 Web、Mobile 與 Desktop 的介面風格、配色、字體配對、無障礙與互動規範及本地搜尋引擎。",
+      "path": "skills/engineering/ui-ux-pro-max"
+    },
+    "docx": {
+      "version": "1.1.0",
       "category": "Productivity",
       "description": "Word (.docx / .dotx) 文件生成、解析、編輯、排版、表格與修訂處理。",
       "path": "skills/productivity/docx"
@@ -120,13 +126,13 @@
       "path": "skills/productivity/grillme"
     },
     "pdf": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "Productivity",
       "description": "PDF (.pdf) 文件讀取、擷取、合併、分割、旋轉、表格填寫與浮水印處理。",
       "path": "skills/productivity/pdf"
     },
     "pptx": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "Productivity",
       "description": "PowerPoint (.pptx / .potx) 簡報讀取、解析、生成、合併與編輯。",
       "path": "skills/productivity/pptx"
@@ -150,7 +156,7 @@
       "path": "skills/productivity/write-great-skill"
     },
     "xlsx": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "Productivity",
       "description": "Excel / CSV (.xlsx / .xlsm / .csv) 試算表計算、公式驗證、清洗與格式化。",
       "path": "skills/productivity/xlsx"
