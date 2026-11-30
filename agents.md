@@ -31,6 +31,7 @@
 - **前端 UI 品味與反粗糙設計 (UI Taste)**：當使用者要求設計、實作、重構、審查或潤飾 Web 或 iOS 使用者介面 (UI/UX) 且需遵循高質感 anti-ui-slop 規範時使用。請載入並遵循 [`skills/engineering/ui-taste/SKILL.md`](skills/engineering/ui-taste/SKILL.md)。
 - **前端視覺風格與介面設計 (Frontend Design)**：當使用者要求設計新 UI 或重塑既有介面、追求具識別度的視覺風格、自訂調色盤、字體排版、設計系統並避免範本化/AI 預設外觀時使用。請載入並遵循 [`skills/engineering/frontend-design/SKILL.md`](skills/engineering/frontend-design/SKILL.md)。
 - **UI/UX 設計智慧庫 (UI/UX Pro Max)**：當使用者設計、建置、審查或修復 Web、Mobile 與 Desktop 介面，需要搜尋風格、配色方案、字體配對、圖表、無障礙與互動規範時使用。請載入並遵循 [`skills/engineering/ui-ux-pro-max/SKILL.md`](skills/engineering/ui-ux-pro-max/SKILL.md)。
+- **Issue 驅動開發與 ADR 收斂工作流 (Issue-Driven Workflow)**：當使用者要進行以 GitHub / GitLab Issue 為核心的開發流程（專案 Issue 範本初始化、開單/接單、開發追蹤，以及在 PR/MR 合併或結案前將討論收斂至 `docs/adr/`）時使用。請載入並遵循 [`skills/productivity/issue-driven-workflow/SKILL.md`](skills/productivity/issue-driven-workflow/SKILL.md)。
 
 
 ## 🔒 僅限手動/顯式調用技能 (Manual-Only Skills)

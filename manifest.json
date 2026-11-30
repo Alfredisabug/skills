@@ -3,7 +3,7 @@
   "name": "alfred-agent-skills",
   "version": "1.0.0",
   "repository": "https://github.com/Alfredisabug/skills",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "skills": {
     "c-clean-architecture-firmware": {
       "version": "1.2.0",
@@ -124,6 +124,12 @@
       "category": "Productivity",
       "description": "扮演產品經理與工作流顧問，透過提問協助釐清產品需求、工作流優化、或建立新 AI Skill 的邊界與目標，確保完全對齊後才開始規劃。",
       "path": "skills/productivity/grillme"
+    },
+    "issue-driven-workflow": {
+      "version": "1.0.0",
+      "category": "Productivity",
+      "description": "以 GitHub / GitLab Issue 為核心的完整開發工作流，涵蓋專案 Issue 範本初始化、開單/接單、開發追蹤，以及結案前過濾討論雜訊並收斂至 docs/adr/。",
+      "path": "skills/productivity/issue-driven-workflow"
     },
     "pdf": {
       "version": "1.1.0",
