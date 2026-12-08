@@ -38,6 +38,7 @@
 以下技能**嚴禁由 Agent 自動匹配或自主觸發**。僅當使用者在對話中**明確指名調用**時，方可載入並遵循：
 - **qwen35-coding-limitation** (Qwen35-CodingLimitation)：高防禦性程式碼缺陷診斷、邊界審查與最小手術式修復（零副作用、禁止自主重構、零外部依賴膨脹）。僅當使用者明確要求時，請載入並遵循 [`skills/engineering/qwen35-coding-limitation/SKILL.md`](skills/engineering/qwen35-coding-limitation/SKILL.md)。
 - **improve-codebase-architecture** (Improve Codebase Architecture)：掃描代碼庫中的架構摩擦與淺模組（Shallow Modules），提議深模組（Deep Modules）重構契機，產生視覺化 HTML 報告並深入對齊架構決策。僅當使用者明確要求時，請載入並遵循 [`skills/engineering/improve-codebase-architecture/SKILL.md`](skills/engineering/improve-codebase-architecture/SKILL.md)。
+- **alfred-web-asset-workflow** (Alfred Web Asset Workflow)：新建或改版需搭配生成圖片素材的網頁時，執行三階段人工確認工作流（規劃風格與素材清單 -> 逐張生圖驗收 -> 素材全數通過後才寫網頁程式碼）。僅當使用者明確要求時，請載入並遵循 [`skills/personal/alfred-web-asset-workflow/SKILL.md`](skills/personal/alfred-web-asset-workflow/SKILL.md)。
 
 
 ## 📌 技能版本與清冊管理規範 (Skills Manifest & Versioning Protocol)

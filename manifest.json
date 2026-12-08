@@ -3,8 +3,14 @@
   "name": "alfred-agent-skills",
   "version": "1.0.0",
   "repository": "https://github.com/Alfredisabug/skills",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-08",
   "skills": {
+    "alfred-web-asset-workflow": {
+      "version": "1.0.0",
+      "category": "Personal",
+      "description": "Alfred 個人網頁素材工作流（僅限手動調用）：先規劃風格與素材清單 -> 逐張生圖並人工驗收 -> 全部通過後才撰寫或修改網頁程式碼。",
+      "path": "skills/personal/alfred-web-asset-workflow"
+    },
     "c-clean-architecture-firmware": {
       "version": "1.2.0",
       "category": "Engineering",
